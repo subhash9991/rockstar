@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rockstar DSP - Fan Hub</title>
+    <style>
+        /* Basic Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #121212;
+            color: #ffffff;
+            line-height: 1.6;
+        }
+
+        /* Navigation Bar with Flexbox */
+        header {
+            background-color: #1f1f1f;
+            padding: 15px 30px;
+            border-bottom: 2px solid #9dff00;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #ff0000;
+            text-decoration: none;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 20px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .nav-links a:hover {
+            color: #00f7ff7b;
+        }
+
+        /* Hero Section with Flexbox */
+        .hero {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 30px;
+            padding: 40px 20px;
+            flex-wrap: wrap;
+            background: linear-gradient(135deg, #1f1f1f, #1a102b);
+        }
+
+        .hero img {
+            width: 280px;
+            height: 280px;
+            object-fit: cover;
+            border-radius: 12px;
+            border: 3px solid #ff4500;
+        }
+
+        .hero-text {
+            max-width: 500px;
+        }
+
+        .hero-text h1 {
+            font-size: 36px;
+            color: #0059ff;
+            margin-bottom: 10px;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 10px 20px;
+            background-color: #0095ff;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        /* Main Content Flex Box Container */
+        .container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 30px 20px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background-color: #1e1e1e;
+            padding: 20px;
+            border-radius: 10px;
+            width: 560px;
+            border: 1px solid #333;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .card h2 {
+            color: #ff4500;
+            font-size: 20px;
+        }
+
+        audio,
+        video {
+            width: 100%;
+            border-radius: 6px;
+        }
+
+        /* Fan Form Section */
+        .form-section {
+            background-color: #1e1e1e;
+            max-width: 500px;
+            margin: 20px auto 40px;
+            padding: 25px;
+            border-radius: 10px;
+            border: 1px solid #333;
+        }
+
+        .form-section h2 {
+            color: #ff4500;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            margin-bottom: 15px;
+        }
+
+        label {
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        select {
+            padding: 10px;
+            border-radius: 5px;
+            border: none;
+            background-color: #2c2c2c;
+            color: #fff;
+        }
+
+        input[type="submit"] {
+            background-color: #ff4500;
+            color: white;
+            padding: 12px;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #e03e00;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 15px;
+            background-color: #1f1f1f;
+            border-top: 1px solid #333;
+            font-size: 14px;
+            color: #aaa;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation Section -->
+    <header>
+        <nav>
+            <a href="#home" class="logo">🎸 Rockstar DSP</a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#music">Music</a></li>
+                <li><a href="#video">Live Concert</a></li>
+                <li><a href="#fanclub">Join Club</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <img src="https://c.saavncdn.com/764/DSP-Love-Songs-Telugu-2014-500x500.jpg" alt="Rockstar Devi Sri Prasad on stage">
+        <div class="hero-text">
+            <h1>Devi Sri Prasad (DSP)</h1>
+            <p>Welcome to the official-style fan page for India's Rockstar! Experience chart-topping beats, electrifying
+                live concerts, and blockbuster soundtracks.</p>
+            <a href="#music" class="btn">Listen Now</a>
+        </div>
+    </section>
+
+    <!-- Media Flexbox Cards -->
+    <main class="container">
+        <!-- Audio Card -->
+        <section id="music" class="card">
+            <h2>🎵 Hit Track Audio</h2>
+            <p>Play a sample DSP mass beat right here:</p>
+            <audio controls>
+                <source src="/You Rock My World-SenSongsMp3.Com.mp3" type="audio/mpeg">
+                Your browser does not support the audio tag.
+            </audio>
+            <a href="#fanclub" style="color: #6f00ff;">Request your favourite song &rarr;</a>
+        </section>
+
+        <!-- Video Card -->
+        <section id="video" class="card">
+            <h2>🎬 Live Concert Clip</h2>
+            <p>Watch Rockstar DSP set the stage on fire:</p>
+                <iframe width="520" height="350" src="https://www.youtube.com/embed/Zb3YE5GkwI4?si=WR4sf0dz35rRMmaM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </video>
+        </section>
+    </main>
+
+    <!-- Fan Club Form with Label & Input -->
+    <section id="fanclub" class="form-section">
+        <h2>Join the DSP Fan Club</h2>
+        <form action="#">
+            <div class="form-group">
+                <label for="username">Your Name:</label>
+                <input type="text" id="username" name="username" placeholder="Enter your name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="song">Favourite DSP Song:</label>
+                <input type="text" id="song" name="song" placeholder="e.g., Oo Antava, Srivalli">
+            </div>
+
+            <div class="form-group">
+                <input type="submit" value="Register Now">
+            </div>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+    </footer>
+
+</body>
+
+</html>
